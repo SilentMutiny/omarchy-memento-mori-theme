@@ -1,0 +1,32 @@
+# Memento Mori — chiaroscuro umber, ossuary bone, reliquary gilt, oxblood
+mode = "dark"
+
+accent = "#c9a24d"
+selection = "#3a2f25"
+muted = "#5e5244"
+
+background = "#13110e"
+dark_background = "#0d0b09"
+darker_background = "#080706"
+lighter_background = "#211c17"
+
+foreground = "#d8cdb9"
+dark_foreground = "#857866"
+light_foreground = "#c2b6a0"
+bright_foreground = "#eee5d3"
+
+red = "#a83a2f"
+yellow = "#c9a24d"
+orange = "#b8703a"
+green = "#76804f"
+cyan = "#6f8b86"
+blue = "#5d6d8a"
+magenta = "#8a4f72"
+brown = "#6b4a2e"
+
+bright_red = "#c8564a"
+bright_yellow = "#e2c27a"
+bright_green = "#98a26c"
+bright_cyan = "#93ada7"
+bright_blue = "#8293b0"
+bright_magenta = "#a86e90"
